@@ -7,7 +7,7 @@ import api from "../lib/axios";
 import Avatar from "../components/Avatar";
 import VideoCall from "../components/VideoCall";
 
-const socket = io.connect("http://localhost:5000");
+const socket = io.connect(import.meta.env.VITE_API_URL || "http://localhost:5000");
 
 const Chat = () => {
     const navigate = useNavigate();
